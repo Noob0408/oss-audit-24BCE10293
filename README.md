@@ -1,6 +1,8 @@
-# Open Source Software Scripts
+# The Open Source Audit - A Capstone Project for OSS NGMC Course
 
-This folder contains five Bash shell scripts created for an Open Source Software course project by Hardik Pichholiya. Each script demonstrates a different Linux-related audit or utility task, including system reporting, package inspection, permission auditing, log analysis, and interactive manifesto generation.
+Studnet Name = Hardik Pichholiya
+Roll number = 24BCE10293
+Chosen software = Git
 
 ## Contents
 
